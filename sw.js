@@ -1,4 +1,4 @@
-const CACHE_NAME = 'idiomas-60d-v1';
+const CACHE_NAME = 'idiomas-60-90d-v2';
 const ASSETS = [
   './',
   './index.html',
